@@ -1,0 +1,379 @@
+/*project 21 service css*/
+@import url('https://fonts.googleapis.com/css2?family=Turret+Road:wght@200&display=swap');
+*{
+	margin:0;
+	padding:0;
+	font-family:arial;
+}
+.full_website_wrapper{
+	width:1400px;
+	height:auto;
+}
+header{ 
+	background-image:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url(img/blue.jpg);
+	height:100vh;
+	background-position:center;
+	background-attachment:fixed;
+}
+
+#service_section_1{
+	background-color:#010311;
+	width:100%;
+	margin:0 auto;
+}
+#service_section_2{
+	background-color:white;
+	width:100%;
+	margin:0 auto;
+}
+#service_section_3{
+	background-color:black;
+	width:100%;
+	margin:0 auto;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.main{
+	max-width:1200px;
+	margin:auto;
+}
+#menu{
+    padding:0;
+	list-style-type:none;
+	width:40%;
+	min-height:38px;
+	margin:0 auto;
+	padding-top:30px;
+}
+#menu li{
+	float:left;
+	position:relative;
+}
+#menu li a{
+	color:#fff;
+	text-decoration:none;
+	padding:10px 20px;
+	display:block;
+	-moz-transition:0.3s all ease;
+	-ms-transition:0.3s all ease;
+	-o-transition:0.3s all ease;
+	-webkit-transition:0.3s all ease;
+	transition:0.3s all ease;
+	font-family: 'Turret Road', cursive;
+    font-weight:bold;
+}
+#menu li a:hover{
+	color:red;
+}
+#menu li ul{
+	list-style-type:none;
+	padding:0;
+	position:absolute;
+	left:-99999px;
+}
+#menu li:hover ul{
+	left:0;
+} 
+#menu li ul li{
+	float:none;
+	width:190px;	
+}
+.bio{
+    position:absolute;
+	top:90%;
+	left:15%;
+	transform:translate(-50%,-50%);
+	-webkit-transform:translate(-50%,-50%);
+	-moz-transform:translate(-50%,-50%);
+	-ms-transform:translate(-50%,-50%);
+	-o-transform:translate(-50%,-50%);
+}
+.bio h3{
+	color:white;
+	font-family: 'Turret Road', cursive;
+	text-transform:uppercase;
+	letter-spacing:10px;	
+}	
+.bio h2{
+	color:white;
+	margin-top:10px;
+	font-family:arial;
+	font-weight:bold;
+	letter-spacing:20px;	
+}
+
+.portfolio_part{
+	width:100%;
+	height:125px;
+	background-color:black;
+}
+.portfolio_part h4{
+	margin-left:550px;
+	padding-top: 55px;
+	color:white;
+}
+.portfolio_part h2{
+	text-align:center;
+	margin-top: -26px;
+	color:white;
+}
+.picture_part{
+	width:100%;
+	height:250px;
+	background-color:black;
+}
+.box{
+	width:300px;
+	height:235px;
+	float:left;
+	margin-right:15px;
+}
+.box_1{
+	margin-left:210px;
+}
+.box img{
+	width:100%;
+	height:235px;
+}
+.picture_part_1{
+	width:100%;
+	height:360px;
+	background-color:black;
+}
+.pic_1 img{
+    width:458px;
+    height:300px;
+    float:left;	
+	margin-right:15px;
+}
+.separate_class{
+	margin-left:210px;
+}
+
+.all_link_wrapper{
+	width:1360px;
+	height:500px;
+	background-color:black;
+	
+}
+
+.link{
+	width:300px;
+	height:400px;
+	background-color:black;
+	float:left;
+	margin-right:15px;
+	margin-left:5px;
+	margin-top:70px;
+	display:inline-block;
+	overflow:hidden;
+}
+.link_1{
+	margin-left:83px;
+}
+.link h2{
+	margin-top:20px;
+	font-size:15px;
+	font-family: 'Turret Road', cursive;
+	padding:10px;
+	margin-left:30px;
+	color:white;
+}
+.link h2:hover{
+	color:yellow;
+}
+.link p{
+	margin-top:8px;
+    margin-left:40px;
+	font-size:13px;
+	color:white;
+	transition:0.1s;
+	-moz-transition:0.1s;
+	-ms-transition:0.1s;
+	-o-transition:0.1s;
+	-webkit-transition:0.1s;
+}
+.link p:hover{
+	color:red;
+}
+small{
+	margin-left:40px;
+	font-size:11px;
+	color:white;
+	transition:0.7s;
+	-webkit-transition:0.7s;
+	-moz-transition:0.7s;
+	-ms-transition:0.7s;
+	-o-transition:0.7s;
+}
+small:hover{
+	color:red;
+}
+.link a{
+	text-decoration:none;
+}
+
+/*
+
+  service part css***************
+  
+*/
+.service_text {
+    margin-top:215px;
+}
+.service_text h2{
+    color: white;
+    margin-left: 446px;
+    margin-top: 185px;
+    font-size: 38px;
+    letter-spacing: 15px;
+}
+.service_text p{
+    color: white;
+    text-align:center;
+    margin-top:22px;
+	margin-bottom:15px;
+	margin-left: -108px;
+}
+.service_part{
+	width:100%;
+	height:590px;
+	background-color:white;
+}
+.s1{
+	width:350px;
+	height:300px;
+	float:left;
+	margin-left:203px;
+	
+}
+.s1 img {
+    width: 80px;
+    height: 80px;
+    position: center;
+    margin-top:90px;
+    left: 10px;
+    margin-left:131px;
+}
+.s1 h2{
+	text-align:center;
+	margin-bottom:10px;
+}
+.s1 p{
+	text-align:center;
+}
+.s2{
+	width:350px;
+	height:300px;
+	float:left;
+	margin-left:203px;
+	
+}
+.s2 img {
+    width: 70px;
+    height: 70px;
+    position: center;
+    margin-top:50px;
+    left: 10px;
+    margin-left:131px;
+}
+.s2 h2{
+	text-align:center;
+	margin-bottom:10px;
+}
+.s2 p{
+	text-align:center;
+}
+
+
+/*===================
+FOOTER SECTION 
+===================*/
+.all_link_wrapper{
+	width:100%;/*1360px*/
+	height:500px;
+	background-color:black;
+	
+}
+.link{
+	width:300px;
+	height:400px;
+	background-color:black;
+	float:left;
+	margin-right:15px;
+	margin-left:5px;
+	margin-top:70px;
+	display:inline-block;
+	overflow:hidden;
+}
+.link_1{
+	margin-left:83px;
+}
+.link h2{
+	margin-top:20px;
+	font-size:15px;
+	font-family: 'Turret Road', cursive;
+	padding:10px;
+	margin-left:30px;
+	color:white;
+}
+.link h2:hover{
+	color:yellow;
+}
+.link p{
+	margin-top:8px;
+    margin-left:40px;
+	font-size:13px;
+	color:white;
+	-webkit-transition:0.1s;
+	-moz-transition:0.1s;
+	-ms-transition:0.1s;
+	-o-transition:0.1s;
+	transition:0.1s;
+}
+.link p:hover{
+	color:red;
+}
+small{
+	margin-left:40px;
+	font-size:11px;
+	color:white;
+	-webkit-transition:0.7s;
+	-moz-transition:0.7s;
+	-ms-transition:0.7s;
+	-o-transition:0.7s;
+	transition:0.7s;
+}
+small:hover{
+	color:red;
+}
+.link a{
+	text-decoration:none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

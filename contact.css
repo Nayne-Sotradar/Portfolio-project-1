@@ -1,0 +1,367 @@
+/*project 21 css*/
+@import url('https://fonts.googleapis.com/css2?family=Turret+Road:wght@200&display=swap');
+*{
+	margin:0;
+	padding:0;
+	font-family:arial;
+}
+.full_website_wrap_part{
+	width:1400px;
+	height:auto;
+}
+header{ 
+	background-image:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url(img/toot.jpg);
+	height:100vh;/*500px*/
+	background-position:center left;
+	background-attachment:fixed;
+}
+section#contact_section_1{
+	width:100%;
+	margin:0 auto;
+	background-color:#696969;
+}
+#contact_section_2{
+	background-color:black;
+	width:100%;
+	margin:0 auto;
+}
+#contact_section_3{
+	background-color:black;
+	width:100%;
+	margin:0 auto;
+}
+
+.main{
+	max-width:1200px;
+	margin:auto;
+}
+#menu{
+    padding:0;
+	list-style-type:none;
+	width:40%;
+	min-height:38px;
+	margin:0 auto;
+	padding-top:30px;
+}
+#menu li{
+	float:left;
+	position:relative;
+}
+#menu li a{
+	color:#fff;
+	text-decoration:none;
+	padding:10px 20px;
+	display:block;
+	transition:0.3s all ease;
+	-webkit-transition:0.3s all ease;
+	-moz-transition:0.3s all ease;
+	-ms-transition:0.3s all ease;
+	-o-transition:0.3s all ease;
+	font-family: 'Turret Road', cursive;
+    font-weight:bold;
+}
+#menu li a:hover{
+	color:red;
+}
+#menu li ul{
+	list-style-type:none;
+	padding:0;
+	position:absolute;
+	left:-99999px;
+}
+#menu li:hover ul{
+	left:0;
+} 
+#menu li ul li{
+	float:none;
+	width:190px;	
+}
+.bio{
+    position:absolute;
+	top:90%;
+	left:15%;
+	transform:translate(-50%,-50%);
+	-webkit-transform:translate(-50%,-50%);
+	-moz-transform:translate(-50%,-50%);
+	-ms-transform:translate(-50%,-50%);
+	-o-transform:translate(-50%,-50%);
+}
+.bio h3{
+	color:white;
+	font-family: 'Turret Road', cursive;
+	text-transform:uppercase;
+	letter-spacing:10px;	
+}	
+.bio h2{
+	color:white;
+	margin-top:10px;
+	font-family:arial;
+	font-weight:bold;
+	letter-spacing:20px;	
+}
+
+.portfolio_part{
+	width:100%;
+	height:125px;
+	background-color:black;
+}
+.portfolio_part h4{
+	margin-left:550px;
+	padding-top: 55px;
+	color:white;
+}
+.portfolio_part h2{
+	text-align:center;
+	margin-top: -26px;
+	color:white;
+}
+.picture_part{
+	width:100%;
+	height:250px;
+	background-color:black;
+}
+.box{
+	width:300px;
+	height:235px;
+	float:left;
+	margin-right:15px;
+}
+.box_1{
+	margin-left:210px;
+}
+.box img{
+	width:100%;
+	height:235px;
+}
+.picture_part_1{
+	width:100%;
+	height:360px;
+	background-color:black;
+}
+.pic_1 img{
+    width:458px;
+    height:300px;
+    float:left;	
+	margin-right:15px;
+}
+.separate_class{
+	margin-left:210px;
+}
+
+.all_link_wrapper{
+	width:100%;
+	height:500px;
+	background-color:black;
+	
+}
+.link{
+	width:300px;
+	height:400px;
+	background-color:black;
+	float:left;
+	margin-right:15px;
+	margin-left:5px;
+	margin-top:70px;
+	display:inline-block;
+	overflow:hidden;
+}
+.link_1{
+	margin-left:83px;
+}
+.link h2{
+	margin-top:20px;
+	font-size:15px;
+	font-family: 'Turret Road', cursive;
+	padding:10px;
+	margin-left:30px;
+	color:white;
+}
+.link h2:hover{
+	color:yellow;
+}
+.link p{
+	margin-top:8px;
+    margin-left:40px;
+	font-size:13px;
+	color:white;
+	transition:0.1s;
+	-webkit-transition:0.1s;
+	-moz-transition:0.1s;
+	-ms-transition:0.1s;
+	-o-transition:0.1s;
+}
+.link p:hover{
+	color:red;
+}
+small{
+	margin-left:40px;
+	font-size:11px;
+	color:white;
+	transition:0.7s;
+	-webkit-transition:0.7s;
+	-moz-transition:0.7s;
+	-ms-transition:0.7s;
+	-o-transition:0.7s;
+}
+small:hover{
+	color:red;
+}
+.link a{
+	text-decoration:none;
+}
+
+
+/*contact box css start*/
+.contact_section{
+	width:100%;
+	height:670px;
+	background-color:black;
+}
+.container{
+	width: 34%;
+	padding: 20px;
+	margin-left: 385px;
+}
+.container h2{
+	width:100%;
+	color:#45f3ff;
+	font-size:36px;
+	text-align:center;
+	margin-bottom:10px;
+	margin-top: 50px;
+}
+.container .row100{
+	position:relative;
+	width:100%;
+	display:grid;
+	grid-template-columns:repeat(auto-fit,minmax(300px,ifr));
+}
+.container .row100 .col{
+	position:relative;
+	width:100%;
+	padding:0 10px;
+	margin:30px 0 10px;
+	transition:0.5s;
+	-webkit-transition:0.5s;
+	-moz-transition:0.5s;
+	-ms-transition:0.5s;
+	-o-transition:0.5s;
+}
+.container .row100 .inputBox{
+	position:relative;
+	width:100%;
+	height:40px;
+	color:#45f3ff;
+}
+.container .row100 .inputBox input,
+.container .row100 .inputBox.textarea textarea
+{
+	position:absolute;
+	width:100%;
+	height:100%;
+	background:transparent;
+	box-shadow:none;
+	border:none;
+	outline:none;
+	font-size:18px;
+	padding:0 10px;
+	z-index:1;
+	color:#000;
+}
+.container .row100 .inputBox .text{
+	position:absolute;
+	top:0;
+	left:0;
+	line-height:40px;
+	font-size:18px;
+	padding:0 10px;
+	display:block;
+	transition:0.5s;
+	-webkit-transition:0.5s;
+	-moz-transition:0.5s;
+	-ms-transition:0.5s;
+	-o-transition:0.5s;
+	pointer-events:none;
+}
+.container .row100 .inputBox input:focus + .text,
+.container .row100 .inputBox input:valid + .text{
+	top:-35px;
+    left:-10px;	
+}
+.container .row100 .inputBox .line{
+	position:absolute;
+	bottom:0;
+	display:block;
+	width:100%;
+	height:2px;
+	background:#45f3ff;
+	transition:0.5s;
+	-webkit-transition:0.5s;
+	-moz-transition:0.5s;
+	-ms-transition:0.5s;
+	-o-transition:0.5s;
+	border-radius:2px;
+	pointer-events:none;
+}
+.container .row100 .inputBox input:focus ~ .line,
+.container .row100 .inputBox input:valid ~ .line{
+	height:100%;
+}
+.container .row100 .inputBox.textarea{
+	position:relative;
+	width:100%;
+	height:100px;
+	padding:10px 0;
+}
+.container .row100 .inputBox.textarea textarea{
+	height:100%;
+	resize:none;
+}
+.container .row100 .inputBox textarea:focus + .text,
+.container .row100 .inputBox textarea:valid + .text{
+	top:-35px;
+    left:-10px;
+}
+.container .row100 .inputBox textarea:focus ~ .line,
+.container .row100 .inputBox textarea:valid ~ .line{
+	height:100%;
+}
+input[type="submit"]{
+	border:none;
+	padding:7px 35px;
+	cursor:pointer;
+	outline:none;
+	background:#45f3ff;
+	color:#000;
+	font-size:18px;
+	border-radius:2px;
+}
+
+/* contact box css end */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
